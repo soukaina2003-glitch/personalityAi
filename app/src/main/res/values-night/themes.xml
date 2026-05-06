@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- On force le mode nuit à utiliser les mêmes réglages que le mode jour pour éviter l'écran noir -->
+    <style name="Theme.AppSoukaina_jabar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+    </style>
+</resources>

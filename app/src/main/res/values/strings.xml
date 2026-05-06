@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AppSoukaina_jabar</string>
+    <string name="admin_title">Espace Admin</string>
+    <string name="stat_inscribed">Inscrits</string>
+    <string name="stat_analyses">Analyses</string>
+    <string name="manage_users">Gestion Utilisateurs</string>
+    <string name="manage_users_desc">Voir les positions GPS et profils</string>
+    <string name="global_stats">Statistiques Globales</string>
+    <string name="global_stats_desc">Répartition des types de personnalité</string>
+    <string name="logout">DÉCONNEXION</string>
+</resources>

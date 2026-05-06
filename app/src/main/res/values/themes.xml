@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Thème forcé en Light et stable -->
+    <style name="Theme.AppSoukaina_jabar" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Fond de fenêtre blanc forcé -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+
+        <!-- Couleurs de l'application -->
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorPrimaryDark">#1E40AF</item>
+        <item name="colorAccent">#F59E0B</item>
+
+        <!-- Barre de statut -->
+        <item name="android:statusBarColor">#1E40AF</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">#2563EB</item>
+    </style>
+
+    <style name="ButtonRounded" parent="">
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>
